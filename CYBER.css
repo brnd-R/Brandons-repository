@@ -1,0 +1,30 @@
+body {
+  background-color: grey;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  color: #800000; /* Dark maroon for body text */
+  text-align: center; /* Aligns all content center, including paragraphs */
+  font-size : 32pt;
+  color: dark black;    /*Bright red text*/
+  padding: 5px 10px;   /*Bright red text*/
+  margin; 20px auto;   /*Centers the h1 horizontally*/
+}
+p.shrt{
+      display:inline-block;   /* shrinks width to fit content*/
+      background-color: lightyellow;
+      width: 600px;   /* fixed width of container*/
+      padding: 5px 10px;  /*optional spacing around text*/
+      margin: 10px 0;   /*vertical spacing*/
+text-align:center;
+}
+h1 {
+  display: inline-block; /* Shrinks width to fit text */
+  background-color: lightblue; /* Corrected: use semicolon, not comma */
+}
+.row {
+  display:flex;   /* enables horizontal layout*/
+  gap: 20px;      /*
+}
+li {
+   text-align: left;
+}
